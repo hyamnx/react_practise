@@ -1,4 +1,4 @@
-function Card2() {
+function Card2(props) {
     return (
 
         <div>
@@ -19,7 +19,7 @@ function Card2() {
                     {/* //image */}
                     <div className="img ">
 
-                        <img src="https://i.pravatar.cc/150?img=12" alt="profile"
+                        <img src={props.dp} alt="profile"
                             className="border border-emerald-500
                     rounded-full w-32 h-32 p-1
                     "
@@ -28,9 +28,9 @@ function Card2() {
 
                     {/* //user deatils */}
                     <div className="userDetails">
-                        <h1 className="font-bold text-2xl">Name</h1>
-                        <h2 className="text-gray-400 text-sm italic">Age</h2>
-                        <p className="text-gray-300 ">profession</p>
+                        <h1 className="font-bold text-2xl">{props.userName}</h1>
+                        <h2 className="text-gray-400 text-sm italic">{props.age} year old</h2>
+                        <p className="text-gray-300 ">{props.prof}</p>
                     </div>
 
                 </div>
